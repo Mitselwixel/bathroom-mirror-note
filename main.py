@@ -1,4 +1,8 @@
-"""Write one bathroom-mirror note to the entry output file."""
+"""Write one bathroom-mirror note to the entry output file.
+
+The note is a single line, well inside the 140-character gate: a running
+tally of shower concerts, the neighbors' encore request, and the earplugs.
+"""
 
 import os
 
